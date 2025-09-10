@@ -1,0 +1,15 @@
+{
+  "name": "nodejs-tutorials",
+  "version": "1.0.0",
+  "main": "urlshort.js",
+  "type": "module",
+  "scripts": {
+    "test": "echo \"Error: no test specified\" && exit 1"
+  },
+  "author": "",
+  "license": "ISC",
+  "description": "",
+  "dependencies": {
+    "uuid": "^12.0.0"
+  }
+}
